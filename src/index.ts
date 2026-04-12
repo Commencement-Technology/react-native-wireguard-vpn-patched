@@ -28,6 +28,12 @@ export interface WireGuardConfig {
   dns?: string[];
   mtu?: number;
   presharedKey?: string;
+  /**
+   * Split tunneling — Android only.
+   * Package names of apps whose traffic should bypass the VPN tunnel.
+   * Example: ["com.google.android.apps.maps", "com.example.bankingapp"]
+   */
+  excludedApps?: string[];
 }
 
 export interface WireGuardStatus {
