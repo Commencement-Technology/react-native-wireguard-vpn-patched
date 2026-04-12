@@ -1,0 +1,55 @@
+{
+  "name": "react-native-wireguard-vpn-patched",
+  "version": "1.0.22-patch.2",
+  "description": "Production-ready React Native WireGuard VPN module with Android VPN permission handling and split tunneling support. Forked from react-native-wireguard-vpn v1.0.22.",
+  "main": "lib/index.js",
+  "types": "lib/index.d.ts",
+  "files": [
+    "src",
+    "lib",
+    "android/build.gradle",
+    "android/src",
+    "ios",
+    "plugin",
+    "app.plugin.js",
+    "react-native-wireguard-vpn-patched.podspec"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build"
+  },
+  "keywords": [
+    "react-native",
+    "wireguard",
+    "vpn",
+    "android",
+    "ios",
+    "split-tunneling",
+    "kill-switch",
+    "tunnel",
+    "wireguard-vpn"
+  ],
+  "author": {
+    "name": "Abdul Ahad",
+    "email": "ahad06074@gmail.com",
+    "url": "https://github.com/AbdulAHAD968"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AbdulAHAD968/react-native-wireguard-vpn-patched.git"
+  },
+  "bugs": {
+    "url": "https://github.com/AbdulAHAD968/react-native-wireguard-vpn-patched/issues"
+  },
+  "homepage": "https://github.com/AbdulAHAD968/react-native-wireguard-vpn-patched#readme",
+  "peerDependencies": {
+    "react": ">=18.2.0",
+    "react-native": ">=0.72.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.0",
+    "@types/react-native": "^0.72.0",
+    "typescript": "^5.0.0"
+  }
+}
